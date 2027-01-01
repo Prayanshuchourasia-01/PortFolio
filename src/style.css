@@ -227,3 +227,15 @@ button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;colo
 .evidence button{display:flex;align-items:center;text-align:left;width:100%;margin-top:16px;gap:16px;border-top:1px solid var(--line);padding-top:16px}
 .evidence button img{width:22%;aspect-ratio:1.2;object-fit:cover;border-radius:8px}
 .evidence small{display:block;margin-top:3px;line-height:1.45;color:var(--muted)}
+.planner{margin-top:20px;background:#181a31;border-radius:12px;padding:20px;border:1px solid #b9acff44}
+.planner small{font:11px var(--mono);color:#c2a4ff;letter-spacing:.1em}
+.planner h3{margin:6px 0 12px}
+.planner label,.planner output{font-size:14px;color:#d7d8ed}
+.planner input{width:100%;accent-color:#c3a2ff;cursor:pointer;margin:12px 0}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.slots div{padding:10px;border-radius:6px;background:#242741;font-size:13px}
+.slots time{display:block;font:11px var(--mono);margin-bottom:6px;opacity:.8}
+.slots .study{background:#49376f;color:#fff}
+.slots .fixed{background:#164041;color:#96f3dc}
+.slots .late{background:#523640;color:#ffcaaf}
+@media(max-width:500px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}

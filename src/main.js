@@ -1,3 +1,4 @@
+import { scheduleDemo, setupSchedule } from './schedule.js'
 import { toolkit, workFor } from './skills.js'
 import { resume } from './resume.js'
 import { icon } from './icons.js'
@@ -97,7 +98,8 @@ function render(data) {
     if (!target) return
     const item = projects[target.dataset.project]
     show(`${cover(item)}<div class="info"><h2 id="dialog-title">${e(item.title)}</h2>${tags(item.tech)}
-      <p>${e(item.description)}</p><p>${e(item.details)}</p><div class="actions">${projectLinks(item)}</div></div>`)
+      <p>${e(item.description)}</p><p>${e(item.details)}</p>${scheduleDemo(item)}<div class="actions">${projectLinks(item)}</div></div>`)
+    setupSchedule(dialog)
   }
   $('#cards').onclick = openProject
   $('#details').onclick = openProject
