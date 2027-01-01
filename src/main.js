@@ -47,7 +47,8 @@ function render(data) {
             ${p.resume ? external(p.resume,resumeLabel,'class="button"') : `<button id="resume" class="button">${resumeLabel}</button>`}</div>
             <div class="connect">${socials}<span class="location">${icon('pin')}${e(p.location)}</span></div>
           </div>
-          <button id="sound" aria-pressed="false" title="Play or pause Dusk, an original instrumental"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span>Play music</span></button>
+          <div class="music"><button id="sound" aria-pressed="false" title="Play or pause Dusk, an original instrumental"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span>Play music</span></button>
+          <label hidden id="volume">Dusk <input type="range" aria-label="Music volume" min="0" max="100" value="28"></label></div>
           <audio preload="none" loop src="dusk.mp3"></audio>
         </div>
       </section>
@@ -124,11 +125,18 @@ function render(data) {
     setTimeout(() => this.nextElementSibling.textContent = '',2500)
   }
   const player = $('audio')
-  player.volume = .28
+  const volume = $('#volume input')
+  try { volume.value = localStorage.getItem('dusk-volume') ?? '28' } catch {}
+  player.volume = volume.valueAsNumber / 100
+  volume.oninput = () => {
+    player.volume = volume.valueAsNumber / 100
+    try { localStorage.setItem('dusk-volume', volume.value) } catch {}
+  }
   $('#sound').onclick = async function() {
     try {
       if (player.paused) await player.play()
       else player.pause()
+      $('#volume').hidden = player.paused
       this.setAttribute('aria-pressed', !player.paused)
       this.lastElementChild.textContent = player.paused ? 'Play music' : 'Pause music'
     } catch { this.lastElementChild.textContent = 'Retry music' }

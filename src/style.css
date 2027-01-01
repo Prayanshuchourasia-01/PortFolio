@@ -55,7 +55,8 @@ h1{font-size:clamp(76px,6.65vw,107px);line-height:.99;letter-spacing:-.066em;fon
 .socials a:hover{transform:translateY(-3px)}
 .location{gap:7px;padding-left:20px;border-left:1px solid #ffffff38;color:#b2bec5;font-size:14px}
 .location .icon{width:16px}
-#sound{position:absolute;right:0;bottom:56px;gap:10px;border-radius:24px;padding:9px 14px;background:#081316b8;backdrop-filter:blur(8px);font:12px/1.4 var(--mono);border:1px solid #ffffff38;color:#effff9}
+.music{position:absolute;right:0;bottom:56px;display:flex;align-items:center;gap:8px}
+#sound{gap:10px;border-radius:24px;padding:9px 14px;background:#081316b8;backdrop-filter:blur(8px);font:12px/1.4 var(--mono);border:1px solid #ffffff38;color:#effff9}
 #sound:hover,#sound[aria-pressed=true]{border-color:var(--mint)}
 .wave{gap:2px;height:15px}
 .wave i{width:2px;height:5px;background:var(--mint)}
@@ -156,7 +157,8 @@ dialog .info{padding:32px}
   .connect{margin-top:17px;gap:14px}
   .socials{gap:16px}
   .location{padding-left:13px;font-size:13px}
-  #sound{bottom:17px;font-size:11px;padding:7px 12px}
+  .music{bottom:17px}
+  #sound{font-size:11px;padding:7px 12px}
   .section{padding:42px 0}
   #projects{padding-top:23px}
   .section-top{margin-bottom:19px;gap:6px}
@@ -190,3 +192,6 @@ dialog .info{padding:32px}
   .cv .entry h3{font-size:12pt}
   .cv p,.cv,.date{font-size:10pt;line-height:1.3;margin-top:4px}
 }
+#volume:not([hidden]){display:flex;align-items:center;gap:8px;color:var(--mint);font:12px var(--mono);background:#061014ed;border:1px solid #ffffff38;border-radius:24px;padding:9px 14px}
+#volume input{accent-color:var(--mint);width:85px;margin:0;cursor:pointer}
+@media(max-width:900px){.music{flex-direction:column-reverse;align-items:flex-end}}
