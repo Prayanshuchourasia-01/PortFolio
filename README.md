@@ -1,25 +1,16 @@
-# Portfolio Website
-This is a responsive portfolio website developed as a Internship Project. It is built using HTML, CSS, and Bootstrap. The website showcases the skills, projects, and contact information of the portfolio owner.
+# Prayanshu Chourasia
 
-# Features
-- Responsive design that adapts to different screen sizes and devices.
-- Home section with an introduction and background information.
-- Projects section to showcase the portfolio owner's previous work.
-- Contact section with a contact form and social media links.
+[Portfolio](https://prayanshuchourasia-01.github.io/PortFolio/) · [Edit content](https://prayanshuchourasia-01.github.io/PortFolio/editor/)
 
-# Technologies & Tools Used
-- HTML
-- CSS
-- Bootstrap
-- VS Code
+## Update the site without coding
 
-# Installation and Usage
-To use this portfolio website, you can follow these steps:
+1. Open the editor. Choose a section, then edit a field or select **Add entry**. Use Experience for jobs and internships, Skills for comma-separated technologies, and Highlights for other achievements. Move projects up or down to choose the three featured projects.
+2. Use **Preview**. The résumé uses your profile, experience, featured projects, skills, certificates and highlights. Supply an external résumé link to replace it. Empty optional sections disappear.
+3. Choose **Publish changes** to download the checked file. Keep the name **portfolio.json**. Open the GitHub upload link in the editor, drop the file into the content folder and commit the replacement to main in GitHub’s web interface. Confirm the Verified badge and wait for Pages to deploy.
+4. Refresh the site after deployment. Drafts stay in the current browser. Discard a draft to reload published data. To undo a published change, download the previous portfolio.json from GitHub file history and upload that version.
 
-- Clone the repository or download the source code.
-- Open the project in your preferred code editor.
-- Customize the content, images, and styling to match your own portfolio.
-- Open the `index.html` file in your browser to view the portfolio website.
+The editor is public. It has no credentials or server write access. Only publish information intended for public viewing.
 
-Feel free to modify the structure, design, and content of the website according to your own preferences and requirements.
+## Development
 
+Run `python3 -m http.server 3000` from the repository and visit http://localhost:3000/. GitHub Pages serves the root of main. No build step is required. Space Grotesk ships under the license in fonts/. Keep commits signed, for example with GitHub's createCommitOnBranch mutation.

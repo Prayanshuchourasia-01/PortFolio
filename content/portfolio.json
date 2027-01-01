@@ -1,0 +1,89 @@
+{
+  "profile": {
+    "name": "Prayanshu Chourasia",
+    "role": "Full Stack Developer",
+    "location": "Guna, India",
+    "status": "Open to opportunities",
+    "intro": "I build web and Android apps, explore AI & ML, and solve problems with code.",
+    "about": "I’m a B.Tech student in Guna, India. Most of my projects start with a problem I run into as a student. A timetable changes, a bill slips my mind, or I get stuck choosing what to learn next. I build tools that help with those everyday decisions.",
+    "learning": "Between projects, I practice algorithms in C++ and experiment with machine learning on real datasets.",
+    "email": "prayanshuchourasia01@gmail.com",
+    "resume": ""
+  },
+  "links": [
+    {"label": "GitHub", "url": "https://github.com/Prayanshuchourasia-01"},
+    {"label": "LinkedIn", "url": "https://www.linkedin.com/in/prayanshuchourasia01/"},
+    {"label": "LeetCode", "url": "https://leetcode.com/u/Prayanshu_01/"}
+  ],
+  "projects": [
+    {
+      "title": "DueVault AI",
+      "description": "An offline-first planner that turns everyday language into reminders and tracks upcoming bills.",
+      "details": "I built a planner that accepts a typed request or a college timetable. Gemini extracts the details of a request, and the app stores schedules locally so they’re still available offline.",
+      "tech": "React, Gemini, Firebase, PWA",
+      "cover": "vault",
+      "source": "https://github.com/Prayanshuchourasia-01/DueVault-AI",
+      "demo": "https://due-vault-ai.vercel.app/"
+    },
+    {
+      "title": "AcademiaSync",
+      "description": "A study scheduler that reshuffles missed sessions around exams, holidays and changing plans.",
+      "details": "An unexpected holiday frees hours on a student’s calendar. AcademiaSync moves priority topics into those gaps and lets students shift or compress study sessions around a trip. Students can export their revised schedules to a calendar.",
+      "tech": "React, JavaScript, Vite, PWA",
+      "cover": "academia",
+      "source": "https://github.com/Prayanshuchourasia-01/AcademiaSync",
+      "demo": ""
+    },
+    {
+      "title": "Lumino Skills",
+      "description": "A course finder that helps students narrow down what to learn based on their interests.",
+      "details": "Choosing a course can mean sorting through a long list of options. I built a filter that turns a student’s preferences into a shorter list of relevant courses.",
+      "tech": "MongoDB, Express, React, Node.js",
+      "cover": "lumino",
+      "source": "https://github.com/Prayanshuchourasia-01/Lumino-Skills-Website",
+      "demo": ""
+    },
+    {
+      "title": "DueMate",
+      "description": "A native Android app for keeping track of bill reminders.",
+      "tech": "Java, Android",
+      "source": "https://github.com/Prayanshuchourasia-01/DueMate"
+    },
+    {
+      "title": "E-commerce Conversion Prediction",
+      "description": "A machine learning project using browsing patterns and customer data to predict purchases.",
+      "tech": "Python, Jupyter, Machine Learning",
+      "source": "https://github.com/Prayanshuchourasia-01/ecommerce-conversion-prediction"
+    },
+    {
+      "title": "Task Manager",
+      "description": "A browser-based task list with progress tracking, built during my web development internship.",
+      "tech": "HTML, CSS, JavaScript",
+      "source": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Data Analysis Intern",
+      "organization": "VOIS · AICTE",
+      "dates": "Oct 2025",
+      "description": "Analyzed Netflix’s catalog in Python, comparing movies and TV shows over time and charting trends across genres and countries.",
+      "url": "https://github.com/Prayanshuchourasia-01/VOIS_AICTE_Oct2025_MajorProject_Prayanshu_Chourasia"
+    },
+    {
+      "title": "Web Development Intern",
+      "organization": "AICTE · FWD",
+      "dates": "Sep 2025",
+      "description": "Built a task manager with HTML, CSS and JavaScript so users could track their progress as they completed tasks.",
+      "url": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
+    }
+  ],
+  "skills": [
+    {"title": "Languages", "tech": "C++, JavaScript, Python, Java, C"},
+    {"title": "Frontend", "tech": "React, HTML, CSS, Tailwind CSS, Vite"},
+    {"title": "Backend & data", "tech": "Node.js, Express, MongoDB, MySQL, Firebase, FastAPI"},
+    {"title": "Tools & platforms", "tech": "Git, GitHub, Android, Jupyter, Postman, Figma"}
+  ],
+  "certificates": [],
+  "highlights": []
+}

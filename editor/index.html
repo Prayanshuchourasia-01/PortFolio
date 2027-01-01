@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Portfolio editor</title>
+<link rel="stylesheet" href="../src/style.css">
+<style>
+main{max-width:850px;margin:auto;padding:32px 5%}
+h1{font-size:40px}
+a,output{color:var(--mint)}
+label{display:grid;gap:5px;margin-bottom:15px}
+input,select,textarea{font:16px/1.45 inherit;font-family:inherit;font-size:16px;color:white;background:var(--bg);border:1px solid #33454b;border-radius:6px;padding:11px;width:100%}
+textarea{min-height:110px;resize:vertical}
+article,details{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px;margin:15px 0}
+summary{cursor:pointer;font-weight:bold;font-size:19px}
+details[open] summary{margin-bottom:17px}
+.toolbar{background:var(--bg);padding:16px 0;position:sticky;top:0;z-index:1}
+.actions{margin:10px 0;gap:10px}
+.button{min-height:39px;padding-inline:13px}
+dialog{width:96vw;max-width:none;height:94dvh;max-height:none}
+iframe{width:100%;height:calc(100% - 60px);border:0}
+dialog button{margin:10px}
+output{display:block;font-size:14px}
+small{color:var(--muted)}
+</style>
+<main>
+<a href="../">← Portfolio</a>
+<h1>Portfolio editor</h1>
+<p>Edits stay in this browser. Only someone with repository write access can publish.</p>
+<div class="toolbar">
+<div class="actions"><button class="button" id="preview">Preview</button><button id="publish" class="button primary">Publish changes</button><button class="button" id="reset">Discard draft</button></div>
+<output id="notice">Loading…</output>
+</div>
+<section hidden id="instructions">
+<h2>Finish on GitHub</h2>
+<p>Upload the downloaded <strong>portfolio.json</strong> in the folder below. If your browser added a number, rename it to portfolio.json first. Choose <strong>Commit changes</strong> on main. GitHub signs web commits. Check the Verified badge and allow a few minutes for Pages to update.</p>
+<a target="_blank" rel="noopener" href="https://github.com/Prayanshuchourasia-01/PortFolio/upload/main/content">Open the GitHub upload page ↗</a>
+</section>
+<div id="controls" hidden>
+<label>Section<select id="group"></select></label>
+<small>* Required · Use HTTPS links. The first three projects are featured.</small>
+<div id="items"></div>
+</div>
+<dialog><button class="button" id="close">← Back to editing</button><iframe title="Draft preview"></iframe></dialog>
+</main>
+<script type="module" src="editor.js"></script>
+</html>
