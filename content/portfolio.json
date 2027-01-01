@@ -5,10 +5,14 @@
     "location": "Guna, India",
     "status": "Open to opportunities",
     "intro": "I build web and Android tools for student life, from shifting study plans to remembering bills.",
-    "about": "I’m a B.Tech student in Guna, India. Most of my projects start with a problem I run into as a student. A timetable changes, a bill slips my mind, or I get stuck choosing what to learn next. I build tools that help with those everyday decisions.",
+    "about": "Most of my projects start with a problem I run into as a student. A timetable changes, a bill slips my mind, or I get stuck choosing what to learn next. I build tools that help with those everyday decisions.",
     "learning": "Between projects, I practice algorithms in C++ and experiment with machine learning on real datasets.",
     "email": "prayanshuchourasia01@gmail.com",
-    "education": "Bachelor of Technology (B.Tech) · In progress",
+    "education": "B.Tech in Computer Science and Engineering",
+    "university": "Jaypee University of Engineering and Technology, Guna",
+    "academicDetails": "Third year · CGPA 7.0 · Micro-specialization in Artificial Intelligence and Machine Learning",
+    "diploma": "Diploma in Computer Science",
+    "college": "Government Polytechnic College, Raghogarh · RGPV",
     "resume": ""
   },
   "links": [

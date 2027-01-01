@@ -3,7 +3,7 @@ import {fields, covers, urls, escape as e, validate, loadContent} from '../src/c
 const $ = id => document.getElementById(id)
 const notice = message => $('notice').textContent = message
 const key = 'portfolio-draft-v1'
-const labels = {education:'Education (degree, school and dates)',links:'Social links',tech:'Technologies, separated by commas',dates:'Date or period',organization:'Company, school or issuer',resume:'External résumé URL (optional)',source:'Source URL',demo:'Demo URL',url:'Link',status:'Availability',learning:'Current interests',cover:'Artwork',intro:'Introduction'}
+const labels = {education:'Degree',university:'University',academicDetails:'Year, CGPA and specialization',diploma:'Previous qualification',college:'Previous college and affiliation',links:'Social links',tech:'Technologies, separated by commas',dates:'Date or period',organization:'Company, school or issuer',resume:'External résumé URL (optional)',source:'Source URL',demo:'Demo URL',url:'Link',status:'Availability',learning:'Current interests',cover:'Artwork',intro:'Introduction'}
 const label = k => labels[k] || k[0].toUpperCase() + k.slice(1)
 let draft, base
 

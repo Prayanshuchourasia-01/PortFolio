@@ -11,6 +11,13 @@ function project(item) {
   return `<article><div class="line"><strong>${e(item.title)}</strong><span>${[item.demo && link(item.demo,'Live app'), item.source && link(item.source,'Source')].filter(Boolean).join(' · ')}</span></div>
     <b>${e(item.tech)}</b><p>${e(item.description)}</p></article>`
 }
+export function education(p) {
+  const degrees = [
+    {title:p.education, organization:p.university, description:p.academicDetails},
+    {title:p.diploma, organization:p.college}
+  ]
+  return section('Education',degrees.filter(d=>d.title),record)
+}
 export function resume({profile:p,links,experience,projects,skills,certificates,highlights}) {
   return `<div class="cv">
     <div class="tools"><button class="primary button" id="print">Print / Save PDF</button></div>
@@ -19,7 +26,7 @@ export function resume({profile:p,links,experience,projects,skills,certificates,
       <div class="subtitle">${e(p.role)} · ${e(p.location)}</div>
       <div class="contacts">${[link('mailto:'+p.email,p.email),...links.map(x=>link(x.url,x.label))].join(' &nbsp; / &nbsp; ')}</div>
       <p>${e(p.intro)}</p>
-      ${p.education ? `<section><h3>Education</h3><strong>${e(p.education)}</strong></section>` : ''}
+      ${education(p)}
       ${section('Experience',experience,record)}
       ${section('Selected projects',projects.slice(0,3),project)}
       ${section('Technical skills',skills,item=>`<div class="skill-line"><strong>${e(item.title)}</strong><span>${e(item.tech)}</span></div>`)}

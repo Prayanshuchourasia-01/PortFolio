@@ -1,6 +1,6 @@
 // Shared by the public site and the editor. A trailing * means required.
 export const fields = {
-  profile: ['name*', 'role*', 'location*', 'status', 'intro*', 'about*', 'learning', 'email*', 'education', 'resume'],
+  profile: ['name*', 'role*', 'location*', 'status', 'intro*', 'about*', 'learning', 'email*', 'education', 'university', 'academicDetails', 'diploma', 'college', 'resume'],
   links: ['label*', 'url*'],
   projects: ['title*', 'description*', 'details', 'tech*', 'cover', 'source', 'demo'],
   experience: ['title*', 'organization*', 'dates*', 'description*', 'url'],

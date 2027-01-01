@@ -241,3 +241,8 @@ button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;colo
 @media(max-width:500px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cover{position:relative}
 .demo-flag{position:absolute;bottom:12px;left:12px;padding:5px 10px;border-radius:6px;background:#110d25ed;color:#f1eaff;font:12px/1.5 var(--mono);border:1px solid #fff4;pointer-events:none}
+.study-history section{margin-top:32px}
+.study-history article{border-left:2px solid var(--mint);margin-top:20px;padding-left:18px}
+.study-history strong{font-size:18px}
+.study-history b{color:var(--mint);display:block;font-weight:500;margin:5px 0}
+.study-history p{font-size:15px}

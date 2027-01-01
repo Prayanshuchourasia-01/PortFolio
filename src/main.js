@@ -1,6 +1,6 @@
 import { hasDemo, scheduleDemo, setupSchedule } from './schedule.js'
 import { toolkit, workFor } from './skills.js'
-import { resume } from './resume.js'
+import { resume, education } from './resume.js'
 import { icon } from './icons.js'
 import { escape as e, loadContent, validate } from './content.js'
 
@@ -69,7 +69,7 @@ function render(data) {
         ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}${toolkit(skills,projects)}</section>` : ''}
         ${certificates.length ? `<section class="section" id="certificates">${heading('award','Certificates')}${certificates.map(entry).join('')}</section>` : ''}
         ${highlights.length ? `<section class="section" id="highlights">${heading('folder','Highlights')}${highlights.map(entry).join('')}</section>` : ''}
-        <section class="section" id="about">${heading('user','About me')}<div class="bio"><p>${e(p.about)}</p><p>${e(p.learning)}</p></div></section>
+        <section class="section" id="about">${heading('user','About me')}<div class="bio"><p>${e(p.about)}</p><p>${e(p.learning)}</p></div><div class="study-history">${education(p)}</div></section>
       </div>
       <section id="contact"><div class="wrap">
         <h2>Let’s talk<em>.</em></h2>
