@@ -95,9 +95,6 @@ h3{font-size:22px;line-height:1.3;letter-spacing:-.035em}
 .date{color:var(--muted);gap:18px;font:14px/1.6 var(--mono);max-width:35%;flex:none}
 .date a{color:var(--mint);font-size:17px}
 .stack{margin-top:30px;grid-template-columns:1fr 1fr}
-.stack article{padding:20px;background:var(--panel);border-radius:12px}
-.stack h3{font-size:19px}
-.stack span{font-size:14px}
 .bio{max-width:770px;margin-top:24px}
 .bio p{font-size:18px;margin-top:12px}
 #about{border:none}
@@ -207,4 +204,17 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
   dialog::backdrop{background:none}
   body,dialog{background:white}
   .paper{padding:0;font-size:11pt;line-height:1.42}
+}
+.stack article{padding:26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#102125,#0b151a 66%);min-width:0}
+.stack article:nth-child(2),.stack article:nth-child(3){background:linear-gradient(135deg,#151d2c,#0b141b 66%)}
+.stack h3{font-size:20px;display:flex;align-items:center;gap:14px}
+.stack h3 span{color:var(--mint);font:14px var(--mono);border-right:1px solid #ffffff30;padding-right:14px}
+.tech-grid{margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tech{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:11px;font-size:14px;font-weight:500;line-height:1.2;min-height:95px;padding:12px 4px;background:#060e1466;border:1px solid #ffffff12;border-radius:10px}
+.tech img{object-fit:contain}
+.logo-github,.logo-express{filter:brightness(0) invert(1)}
+@media(max-width:950px){
+  .stack article{padding:16px}
+  .tech-grid{gap:6px}
+  .tech{font-size:12px;min-height:84px}
 }

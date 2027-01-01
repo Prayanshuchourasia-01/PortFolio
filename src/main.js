@@ -1,3 +1,4 @@
+import { toolkit } from './skills.js'
 import { resume } from './resume.js'
 import { icon } from './icons.js'
 import { escape as e, loadContent, validate } from './content.js'
@@ -64,7 +65,7 @@ function render(data) {
           </article>`).join('')}</div>
         </section>
         ${experience.length ? `<section class="section" id="experience">${heading('briefcase','Experience')}${experience.map(entry).join('')}</section>` : ''}
-        ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}<div class="stack">${skills.map(item=>`<article><h3>${e(item.title)}</h3>${tags(item.tech)}</article>`).join('')}</div></section>` : ''}
+        ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}${toolkit(skills)}</section>` : ''}
         ${certificates.length ? `<section class="section" id="certificates">${heading('award','Certificates')}${certificates.map(entry).join('')}</section>` : ''}
         ${highlights.length ? `<section class="section" id="highlights">${heading('folder','Highlights')}${highlights.map(entry).join('')}</section>` : ''}
         <section class="section" id="about">${heading('user','About me')}<div class="bio"><p>${e(p.about)}</p><p>${e(p.learning)}</p></div></section>
