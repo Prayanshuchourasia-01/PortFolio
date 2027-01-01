@@ -1,4 +1,4 @@
-import { scheduleDemo, setupSchedule } from './schedule.js'
+import { hasDemo, scheduleDemo, setupSchedule } from './schedule.js'
 import { toolkit, workFor } from './skills.js'
 import { resume } from './resume.js'
 import { icon } from './icons.js'
@@ -60,7 +60,7 @@ function render(data) {
           <div class="section-top">${heading('folder','Featured projects')}
           ${projects.length > 3 ? `<button id="all" aria-expanded="false" aria-controls="cards">All projects ${icon('arrow')}</button>` : ''}</div>
           <div class="cards" id="cards">${projects.map((item,index) => `<article class="card" ${index >= 3 ? 'hidden' : ''}>
-            <div class="cover">${cover(item)}</div>
+            <div class="cover">${cover(item)}${hasDemo(item)?'<span class="demo-flag">Try the scheduler ↗</span>':''}</div>
             <div class="info"><h3><button data-project="${index}">${e(item.title)} ${icon('external')}</button></h3>
             <p>${e(item.description)}</p>${tags(item.tech)}</div>
           </article>`).join('')}</div>

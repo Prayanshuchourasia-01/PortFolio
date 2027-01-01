@@ -239,3 +239,5 @@ button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;colo
 .slots .fixed{background:#164041;color:#96f3dc}
 .slots .late{background:#523640;color:#ffcaaf}
 @media(max-width:500px){.slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cover{position:relative}
+.demo-flag{position:absolute;bottom:12px;left:12px;padding:5px 10px;border-radius:6px;background:#110d25ed;color:#f1eaff;font:12px/1.5 var(--mono);border:1px solid #fff4;pointer-events:none}

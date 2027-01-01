@@ -1,6 +1,10 @@
 // A self-contained illustration of moving missed work into free study slots.
+export function hasDemo(item) {
+  return item.source?.replace(/\/$/,'') === 'https://github.com/Prayanshuchourasia-01/AcademiaSync'
+}
+
 export function scheduleDemo(item) {
-  if (item.source?.replace(/\/$/,'') !== 'https://github.com/Prayanshuchourasia-01/AcademiaSync') return ''
+  if (!hasDemo(item)) return ''
   return `<section class="planner">
     <small>INTERACTIVE EXAMPLE</small>
     <h3>What if class runs late?</h3>
