@@ -2,7 +2,7 @@ import {escape as e} from './content.js'
 import {icon} from './icons.js'
 
 const artwork = new Map(Object.entries({
-  'c++':'cplusplus', html:'html5', css:'css3', 'tailwind css':'tailwindcss',
+  'scikit-learn':'scikitlearn', pandas:'pandas', numpy:'numpy', 'c++':'cplusplus', html:'html5', css:'css3', 'tailwind css':'tailwindcss',
   vite:'vitejs', 'node.js':'nodejs',
   ...Object.fromEntries('javascript python java c react express mongodb mysql firebase fastapi git github android jupyter postman figma'.split(' ').map(id=>[id,id]))
 }))

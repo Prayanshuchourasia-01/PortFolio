@@ -1,10 +1,10 @@
 {
   "profile": {
     "name": "Prayanshu Chourasia",
-    "role": "Full Stack Developer",
+    "role": "Aspiring AI/ML Engineer",
     "location": "Guna, India",
     "status": "Open to opportunities",
-    "intro": "I build web and Android tools for student life, from shifting study plans to remembering bills.",
+    "intro": "I use Python to study how people shop online and build apps that help students plan their day.",
     "about": "Most of my projects start with a problem I run into as a student. A timetable changes, a bill slips my mind, or I get stuck choosing what to learn next. I build tools that help with those everyday decisions.",
     "learning": "Between projects, I practice algorithms in C++ and experiment with machine learning on real datasets.",
     "email": "prayanshuchourasia01@gmail.com",
@@ -22,13 +22,12 @@
   ],
   "projects": [
     {
-      "title": "DueVault AI",
-      "description": "Integrated Gemini to turn typed requests into reminders and stored schedules locally for offline access.",
-      "details": "I built a planner that accepts a typed request or a college timetable. Gemini extracts the details of a request, and the app stores schedules locally so they’re still available offline.",
-      "tech": "React, Gemini, Firebase, Tailwind CSS, PWA",
-      "cover": "vault",
-      "source": "https://github.com/Prayanshuchourasia-01/DueVault-AI",
-      "demo": "https://due-vault-ai.vercel.app/"
+      "title": "E-commerce Conversion Prediction",
+      "description": "Compared logistic regression and random forest models for purchase prediction using F1 score on a validation set.",
+      "tech": "Python, pandas, NumPy, scikit-learn, Jupyter",
+      "details": "For the Summer Analytics 2026 Hackathon, I used browsing activity, purchase history and customer data to predict whether a visitor would buy something. I chose a random forest for my final submission.",
+      "source": "https://github.com/Prayanshuchourasia-01/ecommerce-conversion-prediction",
+      "cover": "lumino"
     },
     {
       "title": "AcademiaSync",
@@ -40,11 +39,19 @@
       "demo": ""
     },
     {
+      "title": "DueVault AI",
+      "description": "Integrated Gemini to turn typed requests into reminders and stored schedules locally for offline access.",
+      "details": "I built a planner that accepts a typed request or a college timetable. Gemini extracts the details of a request, and the app stores schedules locally so they’re still available offline.",
+      "tech": "React, Gemini, Firebase, Tailwind CSS, PWA",
+      "cover": "vault",
+      "source": "https://github.com/Prayanshuchourasia-01/DueVault-AI",
+      "demo": "https://due-vault-ai.vercel.app/"
+    },
+    {
       "title": "Lumino Skills",
       "description": "Built Express endpoints to filter MongoDB courses by topic and price and retrieve individual course details.",
       "details": "Choosing a course can mean sorting through a long list of options. I built a filter that turns a student’s preferences into a shorter list of relevant courses.",
       "tech": "MongoDB, Express, React, Node.js",
-      "cover": "lumino",
       "source": "https://github.com/Prayanshuchourasia-01/Lumino-Skills-Website",
       "demo": ""
     },
@@ -53,12 +60,6 @@
       "description": "A native Android app for keeping track of bill reminders.",
       "tech": "Java, Android",
       "source": "https://github.com/Prayanshuchourasia-01/DueMate"
-    },
-    {
-      "title": "E-commerce Conversion Prediction",
-      "description": "A machine learning project using browsing patterns and customer data to predict purchases.",
-      "tech": "Python, Jupyter, Machine Learning",
-      "source": "https://github.com/Prayanshuchourasia-01/ecommerce-conversion-prediction"
     },
     {
       "title": "Task Manager",
@@ -81,7 +82,7 @@
   ],
   "experience": [
     {
-      "title": "Full Stack Developer Intern",
+      "title": "Aspiring AI/ML Engineer Intern",
       "organization": "Shyara Tech Solution (OPC) Pvt. Ltd.",
       "dates": "May – Jun 2026",
       "description": "Built an internal tool that fills DOCX templates, assigns reference numbers and exports PDFs with searchable document history.",
@@ -140,8 +141,9 @@
   "skills": [
     {"title": "Languages", "tech": "C++, JavaScript, Python, Java, C"},
     {"title": "Frontend", "tech": "React, HTML, CSS, Tailwind CSS, Vite"},
-    {"title": "Backend & data", "tech": "Node.js, Express, MongoDB, MySQL, Firebase, FastAPI"},
-    {"title": "Tools & platforms", "tech": "Git, GitHub, Android, Jupyter, Postman, Figma"}
+    {"title": "Backend & databases", "tech": "Node.js, Express, MongoDB, MySQL, Firebase, FastAPI"},
+    {"title": "Data & ML", "tech": "pandas, NumPy, scikit-learn, Jupyter"},
+    {"title": "Tools & platforms", "tech": "Git, GitHub, Android, Postman, Figma"}
   ],
   "certificates": [
     {"title": "Digital Skills: User Experience"},
