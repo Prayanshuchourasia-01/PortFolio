@@ -218,3 +218,12 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
   .tech-grid{gap:6px}
   .tech{font-size:12px;min-height:84px}
 }
+.skill-guide{margin-top:14px}
+.skill-guide .icon{color:var(--mint);width:1em}
+button.tech{position:relative;background:#62f5bc08;border-color:#62f5bc30}
+button.tech:hover{background:#62f5bc14;border-color:var(--mint);transform:translateY(-2px)}
+button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;color:var(--mint)}
+.evidence h2{padding-right:32px}
+.evidence button{display:flex;align-items:center;text-align:left;width:100%;margin-top:16px;gap:16px;border-top:1px solid var(--line);padding-top:16px}
+.evidence button img{width:22%;aspect-ratio:1.2;object-fit:cover;border-radius:8px}
+.evidence small{display:block;margin-top:3px;line-height:1.45;color:var(--muted)}

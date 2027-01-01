@@ -13,10 +13,31 @@ function badge(name) {
   return id ? `<img class="logo-${id}" loading="lazy" src="images/tech/${id}.svg" width="30" height="30" alt="">` : icon('code')
 }
 
-export function toolkit(groups) {
-  return `<div class="stack">${groups.map((group,index)=>`
+function matches(projects, name) {
+  return projects.flatMap((item,i)=>names(item.tech).some(t=>t.toLowerCase()===name.toLowerCase()) ? [i] : [])
+}
+
+function tile(name, projects) {
+  const body = badge(name) + e(name)
+  return matches(projects,name).length
+    ? `<button class="tech" data-skill="${e(name)}" aria-label="Projects using ${e(name)}">${body}${icon('external')}</button>`
+    : `<div class="tech">${body}</div>`
+}
+
+export function workFor(name, projects) {
+  return `<div class="info evidence"><h2 id="dialog-title">${badge(name)}${e(name)}</h2>
+    <p>Projects using ${e(name)}</p>
+    ${matches(projects,name).map(i=>{
+      const item = projects[i]
+      return `<button data-project="${i}">${item.cover ? `<img alt="" src="images/${item.cover}.webp">` : icon('code')}
+        <span><strong>${e(item.title)}</strong><small>${e(item.description)}</small></span>${icon('arrow')}</button>`
+    }).join('')}</div>`
+}
+
+export function toolkit(groups,projects) {
+  return `<p class="skill-guide">Select a skill marked ${icon("external")} to explore the projects I built with it.</p><div class="stack">${groups.map((group,index)=>`
     <article>
       <h3><span>${String(index+1).padStart(2,'0')}</span>${e(group.title)}</h3>
-      <div class="tech-grid">${names(group.tech).map(name=>`<div class="tech">${badge(name)}${e(name)}</div>`).join('')}</div>
+      <div class="tech-grid">${names(group.tech).map(name=>tile(name,projects)).join('')}</div>
     </article>`).join('')}</div>`
 }

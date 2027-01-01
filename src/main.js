@@ -1,4 +1,4 @@
-import { toolkit } from './skills.js'
+import { toolkit, workFor } from './skills.js'
 import { resume } from './resume.js'
 import { icon } from './icons.js'
 import { escape as e, loadContent, validate } from './content.js'
@@ -65,7 +65,7 @@ function render(data) {
           </article>`).join('')}</div>
         </section>
         ${experience.length ? `<section class="section" id="experience">${heading('briefcase','Experience')}${experience.map(entry).join('')}</section>` : ''}
-        ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}${toolkit(skills)}</section>` : ''}
+        ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}${toolkit(skills,projects)}</section>` : ''}
         ${certificates.length ? `<section class="section" id="certificates">${heading('award','Certificates')}${certificates.map(entry).join('')}</section>` : ''}
         ${highlights.length ? `<section class="section" id="highlights">${heading('folder','Highlights')}${highlights.map(entry).join('')}</section>` : ''}
         <section class="section" id="about">${heading('user','About me')}<div class="bio"><p>${e(p.about)}</p><p>${e(p.learning)}</p></div></section>
@@ -82,18 +82,25 @@ function render(data) {
   const dialog = $('dialog')
   function show(body) {
     $('#details').innerHTML = body
-    dialog.showModal()
+    if (!dialog.open) dialog.showModal()
+    else $('.close').focus()
     dialog.scrollTop = 0
   }
   $('.close').onclick = () => dialog.close()
   dialog.onclick = event => { if (event.target === dialog) dialog.close() }
-  $('#cards').onclick = event => {
+  $('#skills')?.addEventListener('click',event=>{
+    const target = event.target.closest('[data-skill]')
+    if (target) show(workFor(target.dataset.skill,projects))
+  })
+  function openProject(event) {
     const target = event.target.closest('[data-project]')
     if (!target) return
     const item = projects[target.dataset.project]
     show(`${cover(item)}<div class="info"><h2 id="dialog-title">${e(item.title)}</h2>${tags(item.tech)}
       <p>${e(item.description)}</p><p>${e(item.details)}</p><div class="actions">${projectLinks(item)}</div></div>`)
   }
+  $('#cards').onclick = openProject
+  $('#details').onclick = openProject
   $('#all')?.addEventListener('click', function() {
     const expanded = this.getAttribute('aria-expanded') !== 'true'
     this.setAttribute('aria-expanded',expanded)
