@@ -175,11 +175,12 @@ dialog .info{padding:32px}
   html{scroll-behavior:auto}
   *,*:before,*:after{animation:none!important;transition:none!important}
 }
+@page{margin:15mm 16mm}
 @media print{
   :root{color-scheme:light}
   body:has(dialog[open]){overflow:visible}
   #site>:not(dialog),.cv .actions,.close{display:none}
-  dialog[open]{position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:none}
+  dialog[open]{margin:0;inset:auto;position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:none}
   dialog::backdrop{background:none}
   body,dialog,.cv *{color:#111!important;background:white!important}
   .cv.info{padding:0}
