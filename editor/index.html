@@ -10,7 +10,7 @@ main{max-width:850px;margin:auto;padding:32px 5%}
 h1{font-size:40px}
 a,output{color:var(--mint)}
 label{display:grid;gap:5px;margin-bottom:15px}
-input,select,textarea{font:16px/1.45 inherit;font-family:inherit;font-size:16px;color:white;background:var(--bg);border:1px solid #33454b;border-radius:6px;padding:11px;width:100%}
+input,select,textarea{line-height:1.45;font-family:inherit;font-size:16px;color:white;background:var(--bg);border:1px solid #33454b;border-radius:6px;padding:11px;width:100%}
 textarea{min-height:110px;resize:vertical}
 article,details{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:20px;margin:15px 0}
 summary{cursor:pointer;font-weight:bold;font-size:19px}
@@ -23,6 +23,21 @@ iframe{width:100%;height:calc(100% - 60px);border:0}
 dialog button{margin:10px}
 output{display:block;font-size:14px}
 small{color:var(--muted)}
+label{grid-template-columns:minmax(0,1fr)}
+input,select,textarea,summary,.actions>*{min-width:0}
+dialog{overflow:hidden}
+iframe{display:block;height:calc(100% - 66px)}
+@media(max-width:600px){
+  main{padding:18px 4%}
+  h1{font-size:32px}
+  article,details{padding:14px}
+  .button,.actions .button{min-height:44px;font-size:13px;padding-inline:10px}
+  .toolbar{padding:6px 0}
+  .toolbar .actions{gap:5px;margin:4px 0;display:grid;grid-template-columns:1fr 1.4fr 1fr}
+  .toolbar .button{padding:5px;font-size:12px}
+  dialog{width:100%;height:100dvh;border:0;border-radius:0}
+}
+@media(max-height:540px){.toolbar{position:static}}
 </style>
 <main>
 <a href="../">← Portfolio</a>
@@ -39,7 +54,7 @@ small{color:var(--muted)}
 </section>
 <div id="controls" hidden>
 <label>Section<select id="group"></select></label>
-<small>* Required · Use HTTPS links. The first three projects are featured.</small>
+<small>* Required · Use HTTPS links. The site features your first three projects. The résumé includes the first two projects, three experiences and three certifications.</small>
 <div id="items"></div>
 </div>
 <dialog><button class="button" id="close">← Back to editing</button><iframe title="Draft preview"></iframe></dialog>

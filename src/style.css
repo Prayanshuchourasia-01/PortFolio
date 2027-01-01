@@ -126,7 +126,7 @@ dialog .info{padding:32px}
   .intro{width:61%}
   h1{font-size:8.25vw}
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .landscape{background-position:76% center}
+  .landscape{background-position:83% center}
 }
 @media(max-width:700px){
   .wrap{width:88%}
@@ -203,9 +203,9 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
   dialog[open]:has(.cv){margin:0;inset:auto;position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:none}
   dialog::backdrop{background:none}
   body,dialog{background:white}
-  .paper{padding:0;font-size:10.8pt;line-height:1.33}
-  .paper h3{margin:.95em 0 .45em}
-  .paper article{margin-top:.52em}
+  .paper{padding:0;font-size:10.6pt;line-height:1.31}
+  .paper h3{margin:.9em 0 .45em}
+  .paper article{margin-top:.45em}
   .paper .line strong a{text-decoration:underline;text-decoration-color:#80b1ab}
   .paper time{white-space:nowrap}
   .paper .contacts{margin:.45em 0}
@@ -253,3 +253,78 @@ button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;colo
 .study-history b{color:var(--mint);display:block;font-weight:500;margin:5px 0}
 .study-history p{font-size:15px}
 .earlier summary{cursor:pointer;color:var(--mint);padding:18px 0;font-weight:600}
+
+/* Keep touch controls reachable, including when phones rotate. */
+@media screen {
+  .section-top,.connect,.address,.actions,.date,.line{min-width:0}
+  .bar,.intro,.entry>div,.paper .line>*{min-width:0}
+  .section-top,.paper .line{flex-wrap:wrap}
+  .entry .date:empty{display:none}
+  .entry:has(.date:empty){gap:0}
+  .paper .contacts{line-height:1.85}
+  .paper .contacts a{display:inline-block;max-width:100%}
+  .paper .line time{flex-shrink:0;max-width:100%}
+  dialog{overscroll-behavior:contain}
+  .cv .tools{position:sticky;top:0;padding-right:0}
+  dialog:has(.cv) .close{position:sticky;float:right;z-index:2;top:10px;right:auto;margin:10px 12px 0 0}
+  .stack article:last-child:nth-child(odd){grid-column:1/-1}
+  .stack article:last-child:nth-child(odd) .tech-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
+  .logo-pandas,.logo-mysql{background:#f6fafc;border-radius:6px;padding:3px}
+}
+@media screen and (min-width:901px) and (max-width:1150px){
+  nav{margin-right:0;gap:18px}
+  .intro{width:55%}
+  .intro p{max-width:88%}
+  .landscape{background-size:cover;background-position:75% center}
+}
+@media screen and (min-width:701px) and (max-width:900px){
+  .intro p{max-width:86%}
+  .landscape:before{background:linear-gradient(90deg,#030b10f5,#030b10ca 44%,transparent 77%),linear-gradient(#020a10ed,transparent 38%)}
+  .card:last-child:nth-child(odd),.card:has(+ [hidden]):nth-child(odd){grid-column:1/-1}
+  .card:not([hidden]):has(+ [hidden]):nth-child(odd){display:grid;grid-template-columns:40% 1fr}
+  .card:not([hidden]):has(+ [hidden]):nth-child(odd) .art{height:100%}
+}
+@media screen and (max-width:900px){
+  nav.open{max-height:calc(100dvh - 70px);overflow:auto;overscroll-behavior:contain}
+  #menu{width:44px;height:44px;flex:none;margin:0 0 0 6px}
+  .talk,.socials a,.date a,#sound,#all,footer a{min-height:44px}
+  .date a{display:grid;place-items:center;width:44px}
+  .date:not(:empty){display:flex;align-items:center}
+  .stack article:last-child:nth-child(odd) .tech-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media screen and (max-width:700px){
+  .landscape{background-size:auto 100%;background-position:85% bottom}
+  .hero{padding-bottom:clamp(295px,70vw,450px)}
+  .section-top{margin-bottom:14px}
+  .entry{gap:7px}
+  .date{font-size:13px}
+  .entry h3{font-size:20px}
+  .paper .line{gap:3px 12px}
+  .paper .contacts a{line-height:1.5}
+  .paper .contacts{line-height:2.1}
+  .planner input{height:36px}
+  .connect{row-gap:4px}
+  .music{bottom:8px}
+  .intro p{max-width:30em}
+  footer{flex-wrap:wrap;gap:6px;padding-block:16px}
+}
+@media screen and (max-width:370px){
+  .wrap{width:91%}
+  .brand{font-size:16px}
+  .brand img{width:22px}
+  .talk{padding:0 9px}
+  .intro .actions .button{padding-inline:10px;font-size:13px}
+  .location{border:0;padding:0}
+  .role{font-size:clamp(14px,4.8vw,17px)}
+  .paper,.info,dialog .info{padding:16px}
+  .tech-grid,.stack article:last-child:nth-child(odd) .tech-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media screen and (max-width:315px){
+  .talk .icon,.brand img{display:none}
+  .intro .actions .button{width:100%}
+  .intro h1{font-size:15vw}
+}
+@media screen and (min-width:1850px){
+  .landscape{background-size:cover;background-position:50% 48%}
+  .landscape:before{background:linear-gradient(90deg,#030b10ee,#030b10bb 40%,transparent 74%),linear-gradient(#020a10ed,transparent 32%)}
+}

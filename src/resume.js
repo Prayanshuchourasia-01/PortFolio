@@ -27,9 +27,9 @@ export function resume({profile:p,links,experience,projects,skills,certificates,
       <div class="contacts">${[link('mailto:'+p.email,p.email),link('https://prayanshuchourasia-01.github.io/PortFolio/','Portfolio'),...links.map(x=>link(x.url,x.label))].join(' &nbsp; / &nbsp; ')}</div>
       ${education(p)}
       ${section('Selected experience',experience.slice(0,3),record)}
-      ${section('Selected projects',projects.slice(0,3),project)}
+      ${section('Selected projects',projects.slice(0,2),project)}
       ${section('Technical skills',skills,item=>`<div class="skill-line"><strong>${e(item.title)}</strong><span>${e(item.tech)}</span></div>`)}
-      ${section('Certifications',certificates.slice(0,2),record)}
-      ${section('Highlights',highlights,record)}
+      ${certificates.length ? `<section><h3>Selected certifications</h3><p>${certificates.slice(0,3).map(item=>link(item.url,item.title)).join(' · ')}</p></section>` : ''}
+      ${section('Highlights',highlights,item=>record({...item,description:''}))}
     </div></div>`
 }

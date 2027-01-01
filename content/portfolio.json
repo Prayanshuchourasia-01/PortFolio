@@ -23,7 +23,7 @@
   "projects": [
     {
       "title": "E-commerce Conversion Prediction",
-      "description": "Compared logistic regression and random forest models for purchase prediction using F1 score on a validation set.",
+      "description": "Compared logistic regression and random forests using F1 scores to predict purchases.",
       "tech": "Python, pandas, NumPy, scikit-learn, Jupyter",
       "details": "For the Summer Analytics 2026 Hackathon, I used browsing activity, purchase history and customer data to predict whether a visitor would buy something. I chose a random forest for my final submission.",
       "source": "https://github.com/Prayanshuchourasia-01/ecommerce-conversion-prediction",
@@ -31,7 +31,7 @@
     },
     {
       "title": "AcademiaSync",
-      "description": "Built a scheduler that redistributes missed study sessions around deadlines and exports updated plans to a calendar.",
+      "description": "Rescheduled missed study sessions around deadlines and added calendar export.",
       "details": "An unexpected holiday frees hours on a student’s calendar. AcademiaSync moves priority topics into those gaps and lets students shift or compress study sessions around a trip. Students can export their revised schedules to a calendar.",
       "tech": "React, JavaScript, Vite, PWA",
       "cover": "academia",
@@ -82,10 +82,10 @@
   ],
   "experience": [
     {
-      "title": "Aspiring AI/ML Engineer Intern",
+      "title": "Full Stack Developer Intern",
       "organization": "Shyara Tech Solution (OPC) Pvt. Ltd.",
       "dates": "May – Jun 2026",
-      "description": "Built an internal tool that fills DOCX templates, assigns reference numbers and exports PDFs with searchable document history.",
+      "description": "Automated DOCX template filling, reference numbering and PDF export for internal documents.",
       "url": ""
     },
     {
@@ -99,7 +99,7 @@
       "title": "Frontend Developer",
       "organization": "Edunet Foundation",
       "dates": "Aug – Sep 2025",
-      "description": "Built a task manager with HTML, CSS and JavaScript so users could track their progress as they completed tasks.",
+      "description": "Built a task manager with progress tracking using HTML, CSS and JavaScript.",
       "url": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
     },
     {
