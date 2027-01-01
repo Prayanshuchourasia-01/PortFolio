@@ -179,7 +179,7 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
 .paper .subtitle{font-size:1.12em;color:#006757;margin:.3em 0;font-weight:600}
 .paper .contacts{margin:.6em 0 1em;font-size:.94em}
 .paper p{font:inherit;color:#35434a;margin-top:.24em}
-.paper h3{font:bold .92em/1.25 Arial,sans-serif;letter-spacing:.13em;color:#006757;text-transform:uppercase;padding-bottom:.32em;border-bottom:1px solid #80b1ab;margin:1.25em 0 .65em;break-after:avoid}
+.paper h3{font:bold .92em/1.25 Arial,sans-serif;letter-spacing:.025em;color:#006757;text-transform:uppercase;padding-bottom:.32em;border-bottom:1px solid #80b1ab;margin:1.25em 0 .65em;break-after:avoid}
 .paper a{color:#005c55;text-decoration:underline;text-underline-offset:2px}
 .paper article{break-inside:avoid;margin-top:.75em}
 .paper .line{display:flex;justify-content:space-between;align-items:baseline;gap:1em}
@@ -195,7 +195,7 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
   .skill-line strong{display:block}
   .paper .line{flex-wrap:wrap;gap:4px 12px}
 }
-@page{margin:15mm 16mm}
+@page{margin:12mm 15mm}
 @media print{
   :root{color-scheme:light}
   body:has(dialog[open]){overflow:visible}
@@ -203,7 +203,13 @@ dialog:has(.cv){width:min(94%,800px);max-height:92dvh}
   dialog[open]:has(.cv){margin:0;inset:auto;position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:none}
   dialog::backdrop{background:none}
   body,dialog{background:white}
-  .paper{padding:0;font-size:11pt;line-height:1.42}
+  .paper{padding:0;font-size:10.8pt;line-height:1.33}
+  .paper h3{margin:.95em 0 .45em}
+  .paper article{margin-top:.52em}
+  .paper .line strong a{text-decoration:underline;text-decoration-color:#80b1ab}
+  .paper time{white-space:nowrap}
+  .paper .contacts{margin:.45em 0}
+  .paper .skill-line{margin-top:.2em}
 }
 .stack article{padding:26px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(135deg,#102125,#0b151a 66%);min-width:0}
 .stack article:nth-child(2),.stack article:nth-child(3){background:linear-gradient(135deg,#151d2c,#0b141b 66%)}
