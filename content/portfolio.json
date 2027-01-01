@@ -23,7 +23,7 @@
   "projects": [
     {
       "title": "DueVault AI",
-      "description": "An offline-first planner that turns everyday language into reminders and tracks upcoming bills.",
+      "description": "Integrated Gemini to turn typed requests into reminders and stored schedules locally for offline access.",
       "details": "I built a planner that accepts a typed request or a college timetable. Gemini extracts the details of a request, and the app stores schedules locally so they’re still available offline.",
       "tech": "React, Gemini, Firebase, Tailwind CSS, PWA",
       "cover": "vault",
@@ -32,7 +32,7 @@
     },
     {
       "title": "AcademiaSync",
-      "description": "A study scheduler that reshuffles missed sessions around exams, holidays and changing plans.",
+      "description": "Built a scheduler that redistributes missed study sessions around deadlines and exports updated plans to a calendar.",
       "details": "An unexpected holiday frees hours on a student’s calendar. AcademiaSync moves priority topics into those gaps and lets students shift or compress study sessions around a trip. Students can export their revised schedules to a calendar.",
       "tech": "React, JavaScript, Vite, PWA",
       "cover": "academia",
@@ -41,7 +41,7 @@
     },
     {
       "title": "Lumino Skills",
-      "description": "A course finder that helps students narrow down what to learn based on their interests.",
+      "description": "Built Express endpoints to filter MongoDB courses by topic and price and retrieve individual course details.",
       "details": "Choosing a course can mean sorting through a long list of options. I built a filter that turns a student’s preferences into a shorter list of relevant courses.",
       "tech": "MongoDB, Express, React, Node.js",
       "cover": "lumino",
@@ -83,14 +83,14 @@
     {
       "title": "Data Analysis Intern",
       "organization": "VOIS · AICTE",
-      "dates": "Oct 2025",
-      "description": "Analyzed Netflix’s catalog in Python, comparing movies and TV shows over time and charting trends across genres and countries.",
+      "dates": "Project · Oct 2025",
+      "description": "Analyzed 7,700+ Netflix catalog records in Python and charted how film and TV releases varied by year, genre and country.",
       "url": "https://github.com/Prayanshuchourasia-01/VOIS_AICTE_Oct2025_MajorProject_Prayanshu_Chourasia"
     },
     {
       "title": "Web Development Intern",
       "organization": "AICTE · FWD",
-      "dates": "Sep 2025",
+      "dates": "Project · Sep 2025",
       "description": "Built a task manager with HTML, CSS and JavaScript so users could track their progress as they completed tasks.",
       "url": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
     }
