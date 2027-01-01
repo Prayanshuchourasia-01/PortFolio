@@ -102,5 +102,11 @@
     {"title": "Tools & platforms", "tech": "Git, GitHub, Android, Jupyter, Postman, Figma"}
   ],
   "certificates": [],
-  "highlights": []
+  "highlights": [
+    {
+      "title": "100+ LeetCode problems solved",
+      "description": "I practice data structures and algorithms in C++, including array problems, sorting and binary search.",
+      "url": "https://leetcode.com/u/Prayanshu_01/"
+    }
+  ]
 }
