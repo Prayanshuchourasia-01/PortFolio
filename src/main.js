@@ -1,3 +1,4 @@
+import { resume } from './resume.js'
 import { icon } from './icons.js'
 import { escape as e, loadContent, validate } from './content.js'
 
@@ -100,15 +101,7 @@ function render(data) {
     $('#projects h2').innerHTML = icon('folder') + (expanded ? 'All projects' : 'Featured projects')
   })
   $('#resume')?.addEventListener('click', () => {
-    const group = (title,items,format=entry) => items.length ? `<h3>${title}</h3>${items.map(format).join('')}` : ''
-    show(`<div class="cv info"><h2 id="dialog-title">${e(p.name)}</h2>
-      <p>${e(p.role)} · ${e(p.location)} · <a href="${email}">${e(p.email)}</a></p>
-      ${links.map(link=>external(link.url,e(link.label))).join(' · ')}
-      <div class="actions"><button class="primary button" id="print">Print / Save PDF</button></div>
-      ${group('Experience',experience)}
-      ${group('Selected projects',projects.slice(0,3),item=>entry({...item,url:item.demo || item.source}))}
-      ${group('Skills',skills,item=>`<p><strong>${e(item.title)}</strong> · ${e(item.tech)}</p>`)}
-      ${group('Certificates',certificates)}${group('Highlights',highlights)}</div>`)
+    show(resume(data))
     $('#print').onclick = () => window.print()
   })
   $('#copy').onclick = async function() {
