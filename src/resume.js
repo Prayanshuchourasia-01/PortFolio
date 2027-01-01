@@ -24,8 +24,7 @@ export function resume({profile:p,links,experience,projects,skills,certificates,
     <div class="paper">
       <h2 id="dialog-title">${e(p.name)}</h2>
       <div class="subtitle">${e(p.role)} · ${e(p.location)}</div>
-      <div class="contacts">${[link('mailto:'+p.email,p.email),...links.map(x=>link(x.url,x.label))].join(' &nbsp; / &nbsp; ')}</div>
-      <p>${e(p.intro)}</p>
+      <div class="contacts">${[link('mailto:'+p.email,p.email),link('https://prayanshuchourasia-01.github.io/PortFolio/','Portfolio'),...links.map(x=>link(x.url,x.label))].join(' &nbsp; / &nbsp; ')}</div>
       ${education(p)}
       ${section('Experience',experience,record)}
       ${section('Selected projects',projects.slice(0,3),project)}
