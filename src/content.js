@@ -5,7 +5,7 @@ export const fields = {
   projects: ['title*', 'description*', 'details', 'tech*', 'cover', 'source', 'demo'],
   experience: ['title*', 'organization*', 'dates*', 'description', 'url'],
   skills: ['title*', 'tech*'],
-  certificates: ['title*', 'organization*', 'dates', 'url'],
+  certificates: ['title*', 'organization', 'dates', 'url'],
   highlights: ['title*', 'description*', 'dates', 'url']
 }
 export const covers = {vault:'Blue shield', academia:'Purple calendar', lumino:'Golden light', valley:'Forest valley'}

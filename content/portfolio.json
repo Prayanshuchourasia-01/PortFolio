@@ -143,7 +143,13 @@
     {"title": "Backend & data", "tech": "Node.js, Express, MongoDB, MySQL, Firebase, FastAPI"},
     {"title": "Tools & platforms", "tech": "Git, GitHub, Android, Jupyter, Postman, Figma"}
   ],
-  "certificates": [],
+  "certificates": [
+    {"title": "Digital Skills: User Experience"},
+    {"title": "Quantum Computing"},
+    {"title": "Email Writing Skills"},
+    {"title": "Web Development Internship"},
+    {"title": "Cyber Security Workshop & Quiz 2026"}
+  ],
   "highlights": [
     {
       "title": "100+ LeetCode problems solved",

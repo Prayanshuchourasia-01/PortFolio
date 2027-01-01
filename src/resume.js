@@ -29,7 +29,7 @@ export function resume({profile:p,links,experience,projects,skills,certificates,
       ${section('Selected experience',experience.slice(0,3),record)}
       ${section('Selected projects',projects.slice(0,3),project)}
       ${section('Technical skills',skills,item=>`<div class="skill-line"><strong>${e(item.title)}</strong><span>${e(item.tech)}</span></div>`)}
-      ${section('Certificates',certificates,record)}
+      ${section('Certifications',certificates.slice(0,2),record)}
       ${section('Highlights',highlights,record)}
     </div></div>`
 }
