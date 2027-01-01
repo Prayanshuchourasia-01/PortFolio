@@ -19,6 +19,7 @@ export function resume({profile:p,links,experience,projects,skills,certificates,
       <div class="subtitle">${e(p.role)} · ${e(p.location)}</div>
       <div class="contacts">${[link('mailto:'+p.email,p.email),...links.map(x=>link(x.url,x.label))].join(' &nbsp; / &nbsp; ')}</div>
       <p>${e(p.intro)}</p>
+      ${p.education ? `<section><h3>Education</h3><strong>${e(p.education)}</strong></section>` : ''}
       ${section('Experience',experience,record)}
       ${section('Selected projects',projects.slice(0,3),project)}
       ${section('Technical skills',skills,item=>`<div class="skill-line"><strong>${e(item.title)}</strong><span>${e(item.tech)}</span></div>`)}
