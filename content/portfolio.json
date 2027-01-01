@@ -4,7 +4,7 @@
     "role": "Full Stack Developer",
     "location": "Guna, India",
     "status": "Open to opportunities",
-    "intro": "I build web and Android apps, explore AI & ML, and solve problems with code.",
+    "intro": "I build web and Android tools for student life, from shifting study plans to remembering bills.",
     "about": "I’m a B.Tech student in Guna, India. Most of my projects start with a problem I run into as a student. A timetable changes, a bill slips my mind, or I get stuck choosing what to learn next. I build tools that help with those everyday decisions.",
     "learning": "Between projects, I practice algorithms in C++ and experiment with machine learning on real datasets.",
     "email": "prayanshuchourasia01@gmail.com",
@@ -21,7 +21,7 @@
       "title": "DueVault AI",
       "description": "An offline-first planner that turns everyday language into reminders and tracks upcoming bills.",
       "details": "I built a planner that accepts a typed request or a college timetable. Gemini extracts the details of a request, and the app stores schedules locally so they’re still available offline.",
-      "tech": "React, Gemini, Firebase, PWA",
+      "tech": "React, Gemini, Firebase, Tailwind CSS, PWA",
       "cover": "vault",
       "source": "https://github.com/Prayanshuchourasia-01/DueVault-AI",
       "demo": "https://due-vault-ai.vercel.app/"
@@ -61,6 +61,18 @@
       "description": "A browser-based task list with progress tracking, built during my web development internship.",
       "tech": "HTML, CSS, JavaScript",
       "source": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
+    },
+    {
+      "title": "Algorithms in C++",
+      "description": "My practice notebook for sorting, array problems and binary search in one and two dimensions.",
+      "tech": "C++, GitHub",
+      "source": "https://github.com/Prayanshuchourasia-01/DSA-journey-striver"
+    },
+    {
+      "title": "FastAPI Practice",
+      "description": "Small API exercises I use to learn backend development in Python.",
+      "tech": "Python, FastAPI",
+      "source": "https://github.com/Prayanshuchourasia-01/FastAPI-Learning"
     }
   ],
   "experience": [
