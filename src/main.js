@@ -47,8 +47,8 @@ function render(data) {
             ${p.resume ? external(p.resume,resumeLabel,'class="button"') : `<button id="resume" class="button">${resumeLabel}</button>`}</div>
             <div class="connect">${socials}<span class="location">${icon('pin')}${e(p.location)}</span></div>
           </div>
-          <button id="sound" aria-pressed="false" title="Toggle forest sounds"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button>
-          <audio preload="none" loop src="forest.mp3"></audio>
+          <button id="sound" aria-pressed="false" title="Play or pause Dusk, an original instrumental"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span>Play music</span></button>
+          <audio preload="none" loop src="dusk.mp3"></audio>
         </div>
       </section>
       <div class="wrap">
@@ -124,14 +124,14 @@ function render(data) {
     setTimeout(() => this.nextElementSibling.textContent = '',2500)
   }
   const player = $('audio')
-  player.volume = .46
+  player.volume = .28
   $('#sound').onclick = async function() {
     try {
       if (player.paused) await player.play()
       else player.pause()
       this.setAttribute('aria-pressed', !player.paused)
-      this.lastElementChild.textContent = player.paused ? 'Sound off' : 'Sound on'
-    } catch { this.lastElementChild.textContent = 'Retry sound' }
+      this.lastElementChild.textContent = player.paused ? 'Play music' : 'Pause music'
+    } catch { this.lastElementChild.textContent = 'Retry music' }
   }
   const menu = $('#menu')
   function toggle(open) {
