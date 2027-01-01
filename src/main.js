@@ -65,7 +65,7 @@ function render(data) {
             <p>${e(item.description)}</p>${tags(item.tech)}</div>
           </article>`).join('')}</div>
         </section>
-        ${experience.length ? `<section class="section" id="experience">${heading('briefcase','Experience')}${experience.map(entry).join('')}</section>` : ''}
+        ${experience.length ? `<section class="section" id="experience">${heading('briefcase','Experience')}${experience.slice(0,3).map(entry).join('')}${experience.length > 3 ? `<details class="earlier"><summary>Earlier experience (${experience.length-3})</summary>${experience.slice(3).map(entry).join('')}</details>` : ''}</section>` : ''}
         ${skills.length ? `<section class="section" id="skills">${heading('code','Tech stack')}${toolkit(skills,projects)}</section>` : ''}
         ${certificates.length ? `<section class="section" id="certificates">${heading('award','Certificates')}${certificates.map(entry).join('')}</section>` : ''}
         ${highlights.length ? `<section class="section" id="highlights">${heading('folder','Highlights')}${highlights.map(entry).join('')}</section>` : ''}

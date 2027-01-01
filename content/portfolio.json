@@ -81,18 +81,60 @@
   ],
   "experience": [
     {
-      "title": "Data Analysis Intern",
-      "organization": "VOIS · AICTE",
-      "dates": "Project · Oct 2025",
+      "title": "Full Stack Developer Intern",
+      "organization": "Shyara Tech Solution (OPC) Pvt. Ltd.",
+      "dates": "May – Jun 2026",
+      "description": "Built an internal tool that fills DOCX templates, assigns reference numbers and exports PDFs with searchable document history.",
+      "url": ""
+    },
+    {
+      "title": "Conversational Data Analysis with LLMs Intern",
+      "organization": "Vodafone Idea Foundation",
+      "dates": "Sep – Oct 2025",
       "description": "Analyzed 7,700+ Netflix catalog records in Python and charted how film and TV releases varied by year, genre and country.",
       "url": "https://github.com/Prayanshuchourasia-01/VOIS_AICTE_Oct2025_MajorProject_Prayanshu_Chourasia"
     },
     {
-      "title": "Web Development Intern",
-      "organization": "AICTE · FWD",
-      "dates": "Project · Sep 2025",
+      "title": "Frontend Developer",
+      "organization": "Edunet Foundation",
+      "dates": "Aug – Sep 2025",
       "description": "Built a task manager with HTML, CSS and JavaScript so users could track their progress as they completed tasks.",
       "url": "https://github.com/Prayanshuchourasia-01/Task-Manager-with-progress"
+    },
+    {
+      "title": "Foundations of AI",
+      "organization": "Edunet Foundation · AICTE & Microsoft Initiative",
+      "dates": "Apr – May 2025",
+      "description": "Practiced Python problem solving and explored the fundamentals of data analysis.",
+      "url": ""
+    },
+    {
+      "title": "Web Developer Intern",
+      "organization": "CODOTECH",
+      "dates": "Nov – Dec 2024",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Web Developer Intern",
+      "organization": "CodeVertex",
+      "dates": "Aug – Oct 2024",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "Frontend Developer Intern",
+      "organization": "CODTECH IT Solutions",
+      "dates": "Aug – Sep 2024",
+      "description": "",
+      "url": ""
+    },
+    {
+      "title": "YIIC 2.0 Intern",
+      "organization": "Scaler School of Technology",
+      "dates": "Jun – Sep 2024",
+      "description": "",
+      "url": ""
     }
   ],
   "skills": [

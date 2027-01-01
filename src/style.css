@@ -252,3 +252,4 @@ button.tech>.icon:last-child{position:absolute;top:8px;right:8px;width:14px;colo
 .study-history strong{font-size:18px}
 .study-history b{color:var(--mint);display:block;font-weight:500;margin:5px 0}
 .study-history p{font-size:15px}
+.earlier summary{cursor:pointer;color:var(--mint);padding:18px 0;font-weight:600}

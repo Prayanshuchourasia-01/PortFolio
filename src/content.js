@@ -3,7 +3,7 @@ export const fields = {
   profile: ['name*', 'role*', 'location*', 'status', 'intro*', 'about*', 'learning', 'email*', 'education', 'university', 'academicDetails', 'diploma', 'college', 'resume'],
   links: ['label*', 'url*'],
   projects: ['title*', 'description*', 'details', 'tech*', 'cover', 'source', 'demo'],
-  experience: ['title*', 'organization*', 'dates*', 'description*', 'url'],
+  experience: ['title*', 'organization*', 'dates*', 'description', 'url'],
   skills: ['title*', 'tech*'],
   certificates: ['title*', 'organization*', 'dates', 'url'],
   highlights: ['title*', 'description*', 'dates', 'url']
